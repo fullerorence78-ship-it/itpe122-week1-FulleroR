@@ -1,4 +1,4 @@
-# Florence Rey M.Fullero
+# Florence Rey M. Fullero
 
 - **Section:** BSIT 2E
 - **GitHub username:** FulleroR
