@@ -3,7 +3,7 @@
 Website: https://www.dorsu.edu.ph
 
 ## B1. Elements panel
-![B1 Elements](screenshots/b1-elements.png)
+![B1 Elements](screenshots/b1-element.png)
 Inspected Element: Main university title ("Davao Oriental State University") in the header
 Tag Name: <h2>
 Attribute: class="start-title"
